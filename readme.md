@@ -2,6 +2,9 @@
 
 This repository contains a simple personal portfolio website created using only HTML, with no CSS or JavaScript.
 
+## Live link
+https://developersarena-1st-task.vercel.app/
+
 ## Project Details
 
 - **Title:**  - BEJUGAM SRI SHIVA BALAJI Portfolio
@@ -31,4 +34,3 @@ Open `index.html` in a web browser to view the portfolio page.
 
 - No CSS or JavaScript is used in this project.
 - All styling and layout are achieved through HTML structure only.
-## Live link
